@@ -1,0 +1,22 @@
+name: Bug Report
+description: Report a bug
+title: "[BUG]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How do we reproduce the issue?
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
